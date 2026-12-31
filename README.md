@@ -4,7 +4,7 @@ Controle de estoque para pequenos negócios. Aqui ficam só os arquivos de insta
 
 | Aparelho | Versão | Arquivo |
 |---|---|---|
-| Celular Android | 0.7.0 | [Baixar](https://github.com/Assisqwt/prateli-instaladores/raw/main/Prateli-celular.apk) |
+| Celular Android | 0.7.1 | [Baixar](https://github.com/Assisqwt/prateli-instaladores/raw/main/Prateli-celular.apk) |
 | Computador com Windows (teste) | 0.8.0 | [Baixar](https://github.com/Assisqwt/prateli-instaladores/raw/main/Prateli-Windows.exe) |
 
 Depois de instalado, o Prateli avisa quando há versão nova e atualiza por dentro do próprio aplicativo.
